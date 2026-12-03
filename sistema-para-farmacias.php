@@ -5,6 +5,10 @@
  * Description: Sistema WordPress para farmacias con inventario por lotes, punto de venta, clientes, comprobantes, dashboard y arquitectura multi-país.
  * Version: 0.23.1
  * Author: Kairoseth
+ * Author URI: https://kairoseth.com/
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+ * Copyright (C) 2026 Eduardo Yauri
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Text Domain: sistema-para-farmacias
