@@ -1,5 +1,14 @@
 # Sistema para Farmacias
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** WordPress pharmacy inventory, POS and country-specific invoicing adapters.
+>
+> **ES:** Gestión de inventario y punto de venta para farmacias en WordPress, con adaptadores de facturación por país.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 Plugin WordPress para gestión de farmacias: productos, inventario por lotes, vencimientos, POS, clientes, ventas, Kardex y facturación electrónica mediante adaptadores por país.
 
 ## Estado
